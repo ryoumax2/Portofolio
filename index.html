@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Nanda Arya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="presentation-container">
+        
+        <section class="slide">
+            <div class="content-wrapper">
+                <div class="text-content">
+                    <p class="category">Fresh Graduate SMK Cibitung 1 | Operator Produksi & IT Support</p>
+                    <h1 class="main-name">NANDA ARYA HANDIKA PUTRA</h1>
+                    <p class="description">
+                        Lulusan baru SIJA SMK Cibitung 1 yang disiplin dan cekatan. Memiliki pengalaman PKL selama 11 bulan sebagai Operator Produksi & Packing, menguasai operasional mesin serta pemeliharaan dasar perangkat IT.
+                </div>
+                <div class="image-content">
+                    <div class="photo-frame"><img src="galeri/nanda.jpeg" alt="Nanda Arya Utama"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="slide">
+            <div class="content-wrapper">
+                <div class="text-content-skills">
+                    <p class="category">Technical Strengths</p>
+                    <h2 class="section-title">KEAHLIAN UTAMA</h2>
+                    <div class="skills-stack">
+                        <div class="skill-group">
+                            <h3>⚙️ Industrial Expertise</h3>
+                            <ul>
+                                <li>Optimasi target output mesin Tape Sticking.</li>
+                                <li>Quality Control (QC) & Visual Inspection presisi.</li>
+                                <li>Penerapan Standar Budaya Kerja 5S/5R & K3.</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>💻 Technical IT Support</h3>
+                            <ul>
+                                <li>Troubleshooting Network (Mikrotik) & Hardware.</li>
+                                <li>Pengelolaan Database Sistem via MySQL.</li>
+                                <li>Development Dashboard Monitoring (HTML/CSS/PHP).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="slide">
+            <div class="full-width-content">
+                <p class="category">Portfolio Gallery</p>
+                <h2 class="section-title">DOKUMENTASI KERJA</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-card" onclick="openLightbox(this)">
+                        <div class="img-box"><img src="galeri/kinerja.jpeg" alt="Area Produksi - PT Alcomex Indo"></div>
+                        <p class="label">Area Produksi</p>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox(this)">
+                        <div class="img-box"><img src="galeri/login.png" alt="Frontend Dev - Dashboard BookHive"></div>
+                        <p class="label">Frontend Dev</p>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox(this)">
+                        <div class="img-box"><img src="galeri/test1.jpeg" alt="Technical Support - Maintenance Jaringan"></div>
+                        <p class="label">Technical Support</p>
+                    </div>
+                    <div class="gallery-card" onclick="openLightbox(this)">
+                        <div class="img-box"><img src="galeri/sertifikat.jpg" alt="Sertifikat Kompetensi Nanda Arya"></div>
+                        <p class="label">Sertifikasi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="slide">
+            <div class="contact-wrapper">
+                <p class="category">Availability</p>
+                <h2 class="section-title center">HUBUNGI SAYA</h2>
+                <div class="contact-links">
+                    <a href="mailto:nandaaryahp0@gmail.com" class="contact-box">
+                        <span class="icon">📧</span><p>Email Profesional</p>
+                    </a>
+                    <a href="https://wa.me/6285179765824?text=Halo%20Nanda%20Arya,%20saya%20tertarik%20dengan%20profil%20Anda%20setelah%20melihat%20portofolio." 
+   class="contact-box" 
+   target="_blank">
+    <span class="icon">📞</span>
+    <p>WhatsApp Saya</p>
+</a>
+                    <div class="contact-box no-hover">
+                        <span class="icon">📍</span><p>Bekasi, Jawa Barat</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-btn">&times;</span>
+        <div class="lightbox-wrap">
+            <img class="lightbox-img" id="lightbox-img">
+            <p id="caption"></p>
+        </div>
+    </div>
+
+    <script>
+        function openLightbox(el) {
+            const img = el.querySelector('img');
+            document.getElementById("lightbox").style.display = "flex";
+            document.getElementById("lightbox-img").src = img.src;
+            document.getElementById("caption").innerHTML = img.alt;
+        }
+        function closeLightbox() {
+            document.getElementById("lightbox").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
